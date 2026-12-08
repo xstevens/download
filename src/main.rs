@@ -11,7 +11,7 @@ use pbr::{ProgressBar, Units};
 
 use reqwest::header;
 use reqwest::tls;
-use sha2::{Sha256, Digest};
+use sha2::{Digest, Sha256};
 use std::fs::File;
 use std::io;
 use std::io::BufWriter;
@@ -76,7 +76,7 @@ fn http_download(
 ) -> reqwest::Result<reqwest::blocking::Response> {
     let client = reqwest::blocking::Client::builder()
         .redirect(reqwest::redirect::Policy::limited(max_redirects))
-        .min_tls_version(tls::Version::TLS_1_2)
+        .min_tls_version(tls::Version::TLS_1_3)
         .connect_timeout(std::time::Duration::from_secs(5))
         .use_rustls_tls()
         .https_only(true)

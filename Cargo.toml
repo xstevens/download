@@ -6,12 +6,12 @@ authors = ["Xavier Stevens"]
 license = "MIT"
 
 [dependencies]
-clap = { version = "4.6.6", features = ["derive"] }
+clap = { version = "4.6.10", features = ["derive"] }
 data-encoding = "2.11.1"
 pbr = "1.1.1"
-reqwest = { version = "0.13.4", features = ["blocking"] }
-hyper = "1.11.0"
-sha2 = "0.11.0"
+reqwest = { version = "0.13.5", features = ["blocking"] }
+hyper = "1.13.1"
+sha2 = "0.11.3"
 
 [profile.release]
 lto = true
